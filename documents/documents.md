@@ -1,0 +1,1 @@
+[Technical Specification](technical_specification.pdf)  
