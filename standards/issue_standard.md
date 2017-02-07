@@ -3,6 +3,8 @@
 Keeping track of issues is an important and sometimes daunting task,
 to make this task easer we have therefore decided to add an own standard
 for writing issues.
+Another reason for this standard is to easier integrate time tracking tools,
+allowing us to get a better understanding of how our estimates stack up against reality.
 
 #### Standard
 ##### Title  
@@ -51,3 +53,18 @@ In this case days are 8 hours.
 Prefer to keep all changes within the issue description itself,  
 i.e. better to update than to comment on the issue.  
 When updating an issue give a comment related to what you changed, and potentially why.  
+
+#### Overarching Tasks  
+Overarching tasks, i.e. tasks that are there to mark a certain amount of work, 
+but that will be composed of sub tasks is marked with a $overarching tag. 
+The $overarching tag will be placed at the bottom of the issue description.
+Overarching tasks does not have time estimates.
+
+#### Sub Tasks  
+Sub tasks are tasks directly connected to an overarching task.  
+They follow the standard task standards, except that they contain a $sub tag at the bottom of the description. 
+Sub tasks will still have estimates, based on their type. If a sub task has an estimate, it is placed above the $sub tag.
+The $sub tag will have the following format:
+$sub #<issue_number>
+Example:
+$sub #14
