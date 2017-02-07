@@ -2,7 +2,7 @@
 #### Rationale  
 Keeping track of issues is an important and sometimes daunting task,
 to make this task easer we have therefore decided to add an own standard
-for writing issues.
+for writing issues.  
 Another reason for this standard is to easier integrate time tracking tools,
 allowing us to get a better understanding of how our estimates stack up against reality.
 
@@ -25,7 +25,9 @@ Time estimate is optional.
 Give a proper outline of what sort of work that needs to be done.  
 Level of detail is up to the reporter, however try to keep it as detailed as possible.  
 Give a time estimate on how long time it will take to complete the task.  
-A task can consist of a couple of steps, however if those steps are of a larger degree, consider creating more tasks and refer to the "parent" task.  
+A task can consist of a couple of steps, however if those steps are of a larger degree,  
+consider creating more tasks and refer to the "parent" task.  
+See Overarching Tasks & Sub Tasks
 
 ###### Enhancement  
 Explain what enhancement that needs to be done where.  
@@ -55,16 +57,16 @@ i.e. better to update than to comment on the issue.
 When updating an issue give a comment related to what you changed, and potentially why.  
 
 #### Overarching Tasks  
-Overarching tasks, i.e. tasks that are there to mark a certain amount of work, 
-but that will be composed of sub tasks is marked with a $overarching tag. 
-The $overarching tag will be placed at the bottom of the issue description.
+Overarching tasks, i.e. tasks that are there to mark a certain amount of work,  
+but that will be composed of sub tasks is marked with a $overarching tag.  
+The $overarching tag will be placed at the bottom of the issue description.  
 Overarching tasks does not have time estimates.
 
 #### Sub Tasks  
 Sub tasks are tasks directly connected to an overarching task.  
-They follow the standard task standards, except that they contain a $sub tag at the bottom of the description. 
-Sub tasks will still have estimates, based on their type. If a sub task has an estimate, it is placed above the $sub tag.
-The $sub tag will have the following format:
-$sub #<issue_number>
-Example:
+They follow the standard task standards, except that they contain a $sub tag at the bottom of the description.  
+Sub tasks will still have estimates, based on their type. If a sub task has an estimate, it is placed above the $sub tag.  
+The $sub tag will have the following format:  
+$sub #<issue_number>  
+Example:  
 $sub #14
