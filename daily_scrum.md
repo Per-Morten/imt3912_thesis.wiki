@@ -24,3 +24,4 @@
 [21.03.2017](files/meetings/daily_scrum/210317.pdf)  
 [22.03.2017](files/meetings/daily_scrum/220317.pdf)  
 [24.03.2017](files/meetings/daily_scrum/240317.pdf)  
+[25.03.2017](files/meetings/daily_scrum/250317.pdf)  
