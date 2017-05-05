@@ -43,3 +43,4 @@
 [01.05.2017](files/meetings/daily_scrum/010517.pdf)  
 [02.05.2017](files/meetings/daily_scrum/020517.pdf)  
 [04.05.2017](files/meetings/daily_scrum/040517.pdf)  
+[05.05.2017](files/meetings/daily_scrum/050517.pdf)  
